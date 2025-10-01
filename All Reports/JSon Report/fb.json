@@ -1,0 +1,587 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 12021646900,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User Have To Launch The Facebook Application Through ChromeBrowser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Launch_The_Facebook_Application_Through_ChromeBrowser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 78681200,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User Have To Maximize The Window",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Maximize_The_Window()"
+            },
+            "keyword": "And "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-10-01T06:00:46.572Z",
+        "line": 8,
+        "name": "To validate the login functionality with valid username and invalid pwd",
+        "description": "",
+        "id": "to-validate-the-login-functionality-of-facebook-application;to-validate-the-login-functionality-with-valid-username-and-invalid-pwd",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 611085500,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "User Have To Enter The Valid UserName and Invalid Password",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Enter_The_Valid_UserName_and_Invalid_Password(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "smartskillstechnologies123@gmail.com",
+                  "sstech@123"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 373926300,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "User Have To Click The Login button",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Click_The_Login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 599978200,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "User Have To Close Browser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Close_Browser()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@smoke"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 3757815400,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User Have To Launch The Facebook Application Through ChromeBrowser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Launch_The_Facebook_Application_Through_ChromeBrowser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 69838700,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User Have To Maximize The Window",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Maximize_The_Window()"
+            },
+            "keyword": "And "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-10-01T06:01:00.404Z",
+        "line": 16,
+        "name": "To validate the login functionality with Invalid username and invalid pwd",
+        "description": "",
+        "id": "to-validate-the-login-functionality-of-facebook-application;to-validate-the-login-functionality-with-invalid-username-and-invalid-pwd",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 2369103600,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "User Have To Launch The Facebook Application Through ChromeBrowser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Launch_The_Facebook_Application_Through_ChromeBrowser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1103290200,
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "User Have To Maximize The Window",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Maximize_The_Window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"#emails\"}\n  (Session info: chrome\u003d140.0.7339.208)\nFor documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nBuild info: version: \u00274.21.0\u0027, revision: \u002779ed462ef4\u0027\nSystem info: os.name: \u0027Windows 10\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002711.0.21\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [dc2250f8eb9437f79b53fc9b9d8f602f, findElement {value\u003demails, using\u003did}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.208, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\\Users\\Admin\\AppData\\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59292}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59292/devtoo..., se:cdpVersion: 140.0.7339.208, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: dc2250f8eb9437f79b53fc9b9d8f602f\r\n\tat java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)\r\n\tat java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)\r\n\tat org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)\r\n\tat org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)\r\n\tat org.step.Stepdefinition.user_Have_To_Enter_The_InValid_UserName_and_Invalid_Password(Stepdefinition.java:54)\r\n\tat ✽.User Have To Enter The InValid UserName and Invalid Password(file:FbLogin.feature:19)\r\n",
+              "duration": 4220098000,
+              "status": "failed"
+            },
+            "line": 19,
+            "name": "User Have To Enter The InValid UserName and Invalid Password",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Enter_The_InValid_UserName_and_Invalid_Password(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "suresh123@gmail.com",
+                  "suresh@123"
+                ]
+              },
+              {
+                "cells": [
+                  "sundar123@gmail.com",
+                  "sundar@123"
+                ]
+              },
+              {
+                "cells": [
+                  "raj123@gmail.com",
+                  "raj@123"
+                ]
+              },
+              {
+                "cells": [
+                  "sugumar123@gmail.com",
+                  "sugumar@123"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1064300,
+              "status": "skipped"
+            },
+            "line": 26,
+            "name": "User Have To Click The Login button",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Click_The_Login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 907700,
+              "status": "skipped"
+            },
+            "line": 27,
+            "name": "User Have To Close Browser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Close_Browser()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@sanity"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 4243377900,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User Have To Launch The Facebook Application Through ChromeBrowser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Launch_The_Facebook_Application_Through_ChromeBrowser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1949235900,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User Have To Maximize The Window",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Maximize_The_Window()"
+            },
+            "keyword": "And "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-10-01T06:01:11.973Z",
+        "line": 29,
+        "name": "To validate the login functionality with Invalid username and valid pwd",
+        "description": "",
+        "id": "to-validate-the-login-functionality-of-facebook-application;to-validate-the-login-functionality-with-invalid-username-and-valid-pwd",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 874042600,
+              "status": "passed"
+            },
+            "line": 30,
+            "name": "User Have To Enter The InValid UserName and valid Password",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Enter_The_InValid_UserName_and_valid_Password(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "username",
+                  "ram123@gmail.com"
+                ]
+              },
+              {
+                "cells": [
+                  "password",
+                  "ram@123"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 218206200,
+              "status": "passed"
+            },
+            "line": 33,
+            "name": "User Have To Click The Login button",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Click_The_Login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 263222900,
+              "status": "passed"
+            },
+            "line": 34,
+            "name": "User Have To Close Browser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Close_Browser()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@regression"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 3588924000,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User Have To Launch The Facebook Application Through ChromeBrowser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Launch_The_Facebook_Application_Through_ChromeBrowser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 60391000,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User Have To Maximize The Window",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Maximize_The_Window()"
+            },
+            "keyword": "And "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-10-01T06:01:19.530Z",
+        "line": 37,
+        "name": "To validate the login functionality with Invalid username and valid pwd",
+        "description": "",
+        "id": "to-validate-the-login-functionality-of-facebook-application;to-validate-the-login-functionality-with-invalid-username-and-valid-pwd",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 286784900,
+              "status": "passed"
+            },
+            "line": 38,
+            "name": "User Have To Enter The Valid UserName and valid Password",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Enter_The_Valid_UserName_and_valid_Password(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "username",
+                  "password"
+                ]
+              },
+              {
+                "cells": [
+                  "sathish123@gmail.com",
+                  "sathis@123"
+                ]
+              },
+              {
+                "cells": [
+                  "sathya123@gmail.com",
+                  "sathya@123"
+                ]
+              },
+              {
+                "cells": [
+                  "Adhavan123@gmail.com",
+                  "adhavan@123"
+                ]
+              },
+              {
+                "cells": [
+                  "sudharsan123@gmail.com",
+                  "sudharsan@123"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 176375800,
+              "status": "passed"
+            },
+            "line": 45,
+            "name": "User Have To Click The Login button",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Click_The_Login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 192898600,
+              "status": "passed"
+            },
+            "line": 46,
+            "name": "User Have To Close Browser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Close_Browser()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@formal"
+          }
+        ]
+      }
+    ],
+    "name": "To Validate The Login Functionality of Facebook Application",
+    "description": "",
+    "id": "to-validate-the-login-functionality-of-facebook-application",
+    "keyword": "Feature",
+    "uri": "file:FbLogin.feature",
+    "tags": [
+      {
+        "name": "@login",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2025-10-01T06:01:23.844Z",
+        "line": 4,
+        "name": "To Validate The SignUp Functionality with Valid credentials",
+        "description": "",
+        "id": "to-validate-signup-functionality-of-the-facebook-application;to-validate-the-signup-functionality-with-valid-credentials",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 3090874900,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User Have To Launch The Facebook Application Through ChromeBrowser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Launch_The_Facebook_Application_Through_ChromeBrowser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 59084200,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User Have To Maximize The Window",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Maximize_The_Window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1380510000,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "user have to click the CreatNewAc button",
+            "match": {
+              "location": "Stepdefinition.user_have_to_click_the_CreatNewAc_button()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 4905200,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "User Have To Pass the Valid Credentials",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Pass_the_Valid_Credentials()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 210494100,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "User Have To Click the SignUp button",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Click_the_SignUp_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 294848900,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "User Have To Close Browser",
+            "match": {
+              "location": "Stepdefinition.user_Have_To_Close_Browser()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@signup"
+          }
+        ]
+      }
+    ],
+    "name": "To Validate SignUp Functionality Of the Facebook Application",
+    "description": "",
+    "id": "to-validate-signup-functionality-of-the-facebook-application",
+    "keyword": "Feature",
+    "uri": "file:FbSignUp.feature",
+    "tags": [
+      {
+        "name": "@signup",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]

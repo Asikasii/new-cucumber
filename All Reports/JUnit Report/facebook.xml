@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="1" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="5" time="42.290641">
+    <testcase classname="To Validate The Login Functionality of Facebook Application" name="To validate the login functionality with valid username and invalid pwd" time="13.819369">
+        <system-out>
+            <![CDATA[Given User Have To Launch The Facebook Application Through ChromeBrowser....passed
+And User Have To Maximize The Window........................................passed
+When User Have To Enter The Valid UserName and Invalid Password.............passed
+And User Have To Click The Login button.....................................passed
+Then User Have To Close Browser.............................................passed
+]]>
+        </system-out>
+    </testcase>
+    <testcase classname="To Validate The Login Functionality of Facebook Application" name="To validate the login functionality with Invalid username and invalid pwd" time="11.552011">
+        <failure message="org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#emails&quot;}&#10;  (Session info: chrome=140.0.7339.208)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception&#10;Build info: version: '4.21.0', revision: '79ed462ef4'&#10;System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.21'&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [dc2250f8eb9437f79b53fc9b9d8f602f, findElement {value=emails, using=id}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.208, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59292}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59292/devtoo..., se:cdpVersion: 140.0.7339.208, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: dc2250f8eb9437f79b53fc9b9d8f602f&#13;&#10;&#9;at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)&#13;&#10;&#9;at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)&#13;&#10;&#9;at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)&#13;&#10;&#9;at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)&#13;&#10;&#9;at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)&#13;&#10;&#9;at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)&#13;&#10;&#9;at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)&#13;&#10;&#9;at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)&#13;&#10;&#9;at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)&#13;&#10;&#9;at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)&#13;&#10;&#9;at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)&#13;&#10;&#9;at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)&#13;&#10;&#9;at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)&#13;&#10;&#9;at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)&#13;&#10;&#9;at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)&#13;&#10;&#9;at org.step.Stepdefinition.user_Have_To_Enter_The_InValid_UserName_and_Invalid_Password(Stepdefinition.java:54)&#13;&#10;&#9;at ✽.User Have To Enter The InValid UserName and Invalid Password(file:FbLogin.feature:19)&#13;&#10;">
+            <![CDATA[Given User Have To Launch The Facebook Application Through ChromeBrowser....passed
+And User Have To Maximize The Window........................................passed
+Given User Have To Launch The Facebook Application Through ChromeBrowser....passed
+And User Have To Maximize The Window........................................passed
+When User Have To Enter The InValid UserName and Invalid Password...........failed
+And User Have To Click The Login button.....................................skipped
+Then User Have To Close Browser.............................................skipped
+
+StackTrace:
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#emails"}
+  (Session info: chrome=140.0.7339.208)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc2250f8eb9437f79b53fc9b9d8f602f, findElement {value=emails, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.208, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59292}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59292/devtoo..., se:cdpVersion: 140.0.7339.208, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc2250f8eb9437f79b53fc9b9d8f602f
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at org.step.Stepdefinition.user_Have_To_Enter_The_InValid_UserName_and_Invalid_Password(Stepdefinition.java:54)
+	at ✽.User Have To Enter The InValid UserName and Invalid Password(file:FbLogin.feature:19)
+]]>
+        </failure>
+    </testcase>
+    <testcase classname="To Validate The Login Functionality of Facebook Application" name="To validate the login functionality with Invalid username and valid pwd" time="7.556172">
+        <system-out>
+            <![CDATA[Given User Have To Launch The Facebook Application Through ChromeBrowser....passed
+And User Have To Maximize The Window........................................passed
+When User Have To Enter The InValid UserName and valid Password.............passed
+And User Have To Click The Login button.....................................passed
+Then User Have To Close Browser.............................................passed
+]]>
+        </system-out>
+    </testcase>
+    <testcase classname="To Validate The Login Functionality of Facebook Application" name="To validate the login functionality with Invalid username and valid pwd 2" time="4.312743">
+        <system-out>
+            <![CDATA[Given User Have To Launch The Facebook Application Through ChromeBrowser....passed
+And User Have To Maximize The Window........................................passed
+When User Have To Enter The Valid UserName and valid Password...............passed
+And User Have To Click The Login button.....................................passed
+Then User Have To Close Browser.............................................passed
+]]>
+        </system-out>
+    </testcase>
+    <testcase classname="To Validate SignUp Functionality Of the Facebook Application" name="To Validate The SignUp Functionality with Valid credentials" time="5.050346">
+        <system-out>
+            <![CDATA[Given User Have To Launch The Facebook Application Through ChromeBrowser....passed
+And User Have To Maximize The Window........................................passed
+When user have to click the CreatNewAc button...............................passed
+And User Have To Pass the Valid Credentials.................................passed
+And User Have To Click the SignUp button....................................passed
+Then User Have To Close Browser.............................................passed
+]]>
+        </system-out>
+    </testcase>
+</testsuite>
